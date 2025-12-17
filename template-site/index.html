@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- =====================================================
+         INDEX.HTML
+         Página inicial do site institucional do hotel
+         Projeto: Seleção Frontend - Grupo Ser Educacional
+         Autor: Jonathan Araújo
+    ====================================================== -->
+
+    <!-- Metadados essenciais -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da página -->
+    <title>Hotel Itaracé</title>
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Estilos globais e específicos da home -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+    <!-- ================== HEADER ================== -->
+    <!-- Logo e navegação principal -->
+    <header>
+        <img src="img/hotel-logo.png" alt="Imagem ilustrativa do hotel Itaracé">
+
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#quartos">Quartos</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================== HERO ================== -->
+    <!-- Seção de destaque inicial -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Conforto e tranquilidade para sua estadia</h1>
+            <p>
+                Aproveite momentos únicos em um ambiente moderno,
+                confortável e preparado para você.
+            </p>
+            <a href="#quartos" class="btn">Conheça nossos quartos</a>
+        </div>
+
+        <img src="img/hotel-hero.png" alt="Vista principal do Hotel Itaracé">
+    </section>
+
+    <!-- ================== QUARTOS ================== -->
+    <!-- Apresentação dos tipos de acomodação -->
+    <section class="quartos" id="quartos">
+        <h2>Nossos Quartos</h2>
+
+        <div class="quartos-lista">
+            <article class="quarto-card">
+                <img src="img/itarace-hotel-01.jpg" alt="Quarto do hotel">
+                <h3>Quarto Standard</h3>
+                <p>Conforto e praticidade para sua estadia.</p>
+            </article>
+
+            <article class="quarto-card">
+                <img src="img/itarace-hotel-02.jpg" alt="Quarto deluxe">
+                <h3>Quarto Deluxe</h3>
+                <p>Mais espaço e comodidade.</p>
+            </article>
+
+            <article class="quarto-card">
+                <img src="img/itarace-hotel-03.jpg" alt="Suíte premium">
+                <h3>Suíte Premium</h3>
+                <p>Experiência completa de conforto.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ================== GALERIA ================== -->
+    <!-- Imagens do ambiente e estrutura do hotel -->
+    <section class="galeria" id="galeria">
+        <h2>Galeria</h2>
+
+        <div class="galeria-grid">
+            <img src="img/itarace-hotel-04.jpg" alt="Área externa do hotel">
+            <img src="img/itarace-hotel-05.jpg" alt="Piscina do hotel">
+            <img src="img/itarace-hotel-06.jpg" alt="Área de lazer">
+        </div>
+    </section>
+
+    <!-- ================== CONTATO ================== -->
+    <!-- Formulário simples para contato -->
+    <section class="contato" id="contato">
+        <h2>Contato</h2>
+
+        <form>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Digite sua mensagem"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- ================== FOOTER ================== -->
+    <!-- Informações finais -->
+    <footer>
+        <p>© 2025 Hotel Itaracé - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Script principal -->
+    <script src="js/main.js"></script>
+</body>
+</html>

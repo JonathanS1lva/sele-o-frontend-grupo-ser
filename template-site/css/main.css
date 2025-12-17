@@ -1,0 +1,44 @@
+/* =====================================================
+   MAIN.CSS
+   Estilos globais e configurações base do projeto
+   Projeto: Seleção Frontend - Grupo Ser Educacional
+   Autor: Jonathan Araújo
+===================================================== */
+
+/* ==================  VARIÁVEIS  ================== */
+/* Paleta de cores utilizada no layout */
+
+:root {
+    --color-light: #ffffff;
+    --color-grey: #CED4DA;
+    --color-dark: #333333;
+    --color-blue: #F0F8FF;
+    --color-blue2: #1188EE;
+}
+
+/* ==================  RESET  ================== */
+/* Padronização visual entre navegadores */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Remove estilos padrões de listas */
+ul {
+    list-style: none;
+}
+
+/* Remove sublinhado padrão de links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Garante comportamento previsível das imagens */
+img {
+    display: block;
+    max-width: 100%;
+}
